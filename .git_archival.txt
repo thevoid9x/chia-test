@@ -1,0 +1,4 @@
+node: a14d12a925ec0fd4cb9ed9a398be49a5b278ae02
+node-date: 2026-12-09T16:31:25-08:00
+describe-name: 3.0.0-b2-9-ga14d12a925e
+ref-names: HEAD -> main
